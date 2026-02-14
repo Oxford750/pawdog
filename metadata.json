@@ -1,0 +1,7 @@
+{
+  "name": "Pawsitive Aid Fund",
+  "description": "A dedicated platform for South African pet rescue and aid donations, powered by local payment solutions.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
